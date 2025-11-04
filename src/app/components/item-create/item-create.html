@@ -1,0 +1,96 @@
+<!-- components/item-create/item-create.component.html - 新增模板 -->
+<!-- 📌 類比 Vue: views/ItemCreate.vue 的 <template> -->
+
+<div class="item-create">
+  <!-- 頁面標題 -->
+  <div class="page-header">
+    <h2>新增項目</h2>
+    <button mat-raised-button (click)="goBack()">
+      <mat-icon>arrow_back</mat-icon>
+      返回列表
+    </button>
+  </div>
+
+  <!-- 表單卡片 -->
+  <mat-card>
+    <mat-card-content>
+      <form (ngSubmit)="handleSubmit()">
+        <!-- 標題輸入框 -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>標題</mat-label>
+          <input 
+            matInput 
+            placeholder="請輸入標題（必填）"
+            [(ngModel)]="formData().title"
+            name="title"
+            maxlength="100"
+            required>
+          <mat-hint align="end">{{ formData().title.length }} / 100</mat-hint>
+        </mat-form-field>
+        
+        <!-- 開始時間選擇器 -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>開始時間</mat-label>
+          <input 
+            matInput 
+            [matDatepicker]="startPicker"
+            placeholder="請選擇開始時間（必填）"
+            (dateChange)="onStartTimeChange($event.value)"
+            required>
+          <mat-datepicker-toggle matSuffix [for]="startPicker"></mat-datepicker-toggle>
+          <mat-datepicker #startPicker></mat-datepicker>
+        </mat-form-field>
+        
+        <!-- 結束時間選擇器 -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>結束時間</mat-label>
+          <input 
+            matInput 
+            [matDatepicker]="endPicker"
+            placeholder="請選擇結束時間（必填）"
+            (dateChange)="onEndTimeChange($event.value)"
+            required>
+          <mat-datepicker-toggle matSuffix [for]="endPicker"></mat-datepicker-toggle>
+          <mat-datepicker #endPicker></mat-datepicker>
+        </mat-form-field>
+        
+        <!-- 備註輸入框 -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>備註</mat-label>
+          <textarea 
+            matInput 
+            placeholder="請輸入備註（非必填）"
+            [(ngModel)]="formData().note"
+            name="note"
+            rows="5"
+            maxlength="500">
+          </textarea>
+          <mat-hint align="end">{{ formData().note.length }} / 500</mat-hint>
+        </mat-form-field>
+        
+        <!-- 按鈕組 -->
+        <div class="button-group">
+          <button 
+            mat-raised-button 
+            color="primary" 
+            type="submit"
+            [disabled]="submitting()">
+            {{ submitting() ? '儲存中...' : '儲存' }}
+          </button>
+          <button 
+            mat-raised-button 
+            type="button"
+            (click)="handleReset()">
+            重置
+          </button>
+          <button 
+            mat-raised-button 
+            type="button"
+            (click)="goBack()">
+            取消
+          </button>
+        </div>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>

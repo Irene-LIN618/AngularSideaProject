@@ -1,0 +1,77 @@
+<!-- components/login/login.component.html - 登入模板 -->
+<!-- 📌 類比 Vue: views/Login.vue 的 <template> -->
+
+<div class="login-container">
+  <mat-card class="login-box">
+    <mat-card-header>
+      <mat-card-title class="login-title">項目管理系統</mat-card-title>
+      <mat-card-subtitle class="login-subtitle">請登入以繼續</mat-card-subtitle>
+    </mat-card-header>
+    
+    <mat-card-content>
+      <form (ngSubmit)="handleLogin()">
+        <!-- 
+          🔧 帳號輸入框 
+          📌 [(ngModel)] 類比 Vue 的 v-model
+          📌 要用 .set() 來更新 signal
+        -->
+        <mat-form-field appearance="outline" class="full-width">
+          <!-- appearance:表單欄位外觀樣式 -->
+          <mat-label>帳號</mat-label>
+          <input 
+            matInput 
+            placeholder="請輸入帳號"
+            [ngModel]="username()"
+            (ngModelChange)="username.set($event)"
+            name="username">
+            <!-- [ngModel]雙向綁定值 -->
+            <!-- ngModelChange監聽輸入變化，當輸入變更就呼叫 signal 的 .set() 更新值 -->
+            <!-- HTML 表單元素必須有 name 才會被 ngForm 正確管理 -->
+          <mat-icon matPrefix>person</mat-icon>
+        </mat-form-field>
+        
+        <!-- 🔧 密碼輸入框 -->
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>密碼</mat-label>
+          <input 
+            matInput 
+            type="password"
+            placeholder="請輸入密碼"
+            [ngModel]="password()"
+            (ngModelChange)="password.set($event)"
+            name="password"
+            (keyup.enter)="handleLogin()">
+            <!-- (keyup.enter)當使用者在此輸入框按 Enter（鍵盤事件）時也會呼叫 -->
+          <mat-icon matPrefix>lock</mat-icon>
+        </mat-form-field>
+        
+        <!-- 
+          🔧 登入按鈕 
+          📌 [disabled] 類比 Vue 的 :disabled
+        -->
+        <button 
+          mat-raised-button 
+          color="primary" 
+          type="submit"
+          class="full-width"
+          [disabled]="loading()">
+          {{ loading() ? '登入中...' : '登入' }}
+        </button>
+        <!-- [disabled] 是屬性綁定（property binding）決定按鈕是否禁用 -->
+      </form>
+      
+      <!-- 🔧 測試帳號提示 -->
+      <div class="account-tips">
+        <p class="tips-title">測試帳號：</p>
+        <div class="tips-item">
+          <span class="tips-label">管理者：</span>
+          <span>admin / admin</span>
+        </div>
+        <div class="tips-item">
+          <span class="tips-label">瀏覽者：</span>
+          <span>reviewer / reviewer</span>
+        </div>
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

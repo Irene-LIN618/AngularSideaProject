@@ -1,0 +1,87 @@
+/* components/item-list/item-list.component.css - 列表樣式 */
+/* 📌 類比 Vue: views/ItemList.vue 的 <style scoped> */
+
+.item-list {
+  max-width: 100%;
+}
+
+/* 頂部資訊欄 */
+.top-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 16px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+/* 頁面標題區域 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+}
+
+/* 搜尋卡片 */
+.search-card {
+  margin-bottom: 20px;
+  padding: 16px;
+}
+.search-field {
+  max-width: 400px;
+  width: 100%;
+}
+
+.search-tip {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #909399;
+}
+
+/* 表格卡片 */
+.table-card {
+  padding: 16px;
+}
+
+/* 載入中容器 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.loading-container p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #909399;
+}
+
+/* 表格 */
+.full-width {
+  width: 100%;
+}
+
+/* 操作按鈕 */
+.action-btn {
+  margin-right: 8px;
+}
+
+/* 分頁器 */
+mat-paginator {
+  margin-top: 16px;
+}

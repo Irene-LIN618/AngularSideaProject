@@ -1,0 +1,2 @@
+/* export componentName extends componentName{}*/
+

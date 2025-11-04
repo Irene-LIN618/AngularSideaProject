@@ -1,0 +1,48 @@
+/* app.component.css - 根組件樣式 */
+/* 📌 類比 Vue: App.vue 的 <style scoped> */
+
+/* 全局樣式 */
+#app {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+/* 頂部導航欄樣式 */
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.header-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* 主內容區域 */
+.app-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* 登入頁時不要上方內距 */
+.app-main.no-header {
+  padding: 0;
+  max-width: 100%;
+}

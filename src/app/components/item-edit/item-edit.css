@@ -1,0 +1,325 @@
+/* components/item-create/item-create.component.css */
+/* components/item-edit/item-edit.component.css */
+/* 📌 這兩個檔案的樣式是一樣的 */
+/* 📌 類比 Vue: views/ItemCreate.vue 和 ItemEdit.vue 的 <style scoped> */
+
+.item-create,
+.item-edit {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 頁面標題區域 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+}
+
+/* 載入中容器 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.loading-container p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #909399;
+}
+
+/* 找不到數據 */
+.not-found {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.warning-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  color: #ff9800;
+}
+
+.not-found h3 {
+  margin: 16px 0 8px;
+  font-size: 20px;
+  color: #303133;
+}
+
+.not-found p {
+  margin: 0 0 24px;
+  color: #909399;
+}
+
+/* 表單 */
+mat-card {
+  padding: 24px;
+}
+
+.full-width {
+  width: 100%;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* 按鈕組 */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}/* components/item-create/item-create.component.css */
+/* components/item-edit/item-edit.component.css */
+/* 📌 這兩個檔案的樣式是一樣的 */
+/* 📌 類比 Vue: views/ItemCreate.vue 和 ItemEdit.vue 的 <style scoped> */
+
+.item-create,
+.item-edit {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 頁面標題區域 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+}
+
+/* 載入中容器 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.loading-container p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #909399;
+}
+
+/* 找不到數據 */
+.not-found {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.warning-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  color: #ff9800;
+}
+
+.not-found h3 {
+  margin: 16px 0 8px;
+  font-size: 20px;
+  color: #303133;
+}
+
+.not-found p {
+  margin: 0 0 24px;
+  color: #909399;
+}
+
+/* 表單 */
+mat-card {
+  padding: 24px;
+}
+
+.full-width {
+  width: 100%;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* 按鈕組 */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}/* components/item-create/item-create.component.css */
+/* components/item-edit/item-edit.component.css */
+/* 📌 這兩個檔案的樣式是一樣的 */
+/* 📌 類比 Vue: views/ItemCreate.vue 和 ItemEdit.vue 的 <style scoped> */
+
+.item-create,
+.item-edit {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 頁面標題區域 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+}
+
+/* 載入中容器 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.loading-container p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #909399;
+}
+
+/* 找不到數據 */
+.not-found {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.warning-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  color: #ff9800;
+}
+
+.not-found h3 {
+  margin: 16px 0 8px;
+  font-size: 20px;
+  color: #303133;
+}
+
+.not-found p {
+  margin: 0 0 24px;
+  color: #909399;
+}
+
+/* 表單 */
+mat-card {
+  padding: 24px;
+}
+
+.full-width {
+  width: 100%;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* 按鈕組 */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}/* components/item-create/item-create.component.css */
+/* components/item-edit/item-edit.component.css */
+/* 📌 這兩個檔案的樣式是一樣的 */
+/* 📌 類比 Vue: views/ItemCreate.vue 和 ItemEdit.vue 的 <style scoped> */
+
+.item-create,
+.item-edit {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 頁面標題區域 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+}
+
+/* 載入中容器 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.loading-container p {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #909399;
+}
+
+/* 找不到數據 */
+.not-found {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.warning-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  color: #ff9800;
+}
+
+.not-found h3 {
+  margin: 16px 0 8px;
+  font-size: 20px;
+  color: #303133;
+}
+
+.not-found p {
+  margin: 0 0 24px;
+  color: #909399;
+}
+
+/* 表單 */
+mat-card {
+  padding: 24px;
+}
+
+.full-width {
+  width: 100%;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* 按鈕組 */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
